@@ -1,0 +1,1938 @@
+{
+ "lastUpdated": "2026-04-28T18:19:49Z",
+ "note": "Subset: only filers matched to Nov 2026 TX House/Senate general candidates.",
+ "tags": [
+  {
+   "filer_id": "00089945",
+   "party": "DEMOCRAT",
+   "name": "Allen, Fantasha (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00054808",
+   "party": "DEMOCRAT",
+   "name": "Anchia, Rafael M. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090333",
+   "party": "DEMOCRAT",
+   "name": "Barnett, Leilani L.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090138",
+   "party": "DEMOCRAT",
+   "name": "Barton, Valorie (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089799",
+   "party": "DEMOCRAT",
+   "name": "Bean Thornton, Sharron Ashley (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00070466",
+   "party": "DEMOCRAT",
+   "name": "Bernal, Diego M. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085598",
+   "party": "DEMOCRAT",
+   "name": "Bhojani, Salman (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090364",
+   "party": "DEMOCRAT",
+   "name": "Black, Brittany N. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089977",
+   "party": "DEMOCRAT",
+   "name": "Bord, Stefanie (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00080443",
+   "party": "DEMOCRAT",
+   "name": "Bowers, Rhetta A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090475",
+   "party": "DEMOCRAT",
+   "name": "Brandyburg, Lawrence D. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090202",
+   "party": "DEMOCRAT",
+   "name": "Breaux, Darlene E. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090263",
+   "party": "DEMOCRAT",
+   "name": "Brennan, Catherine A. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089975",
+   "party": "DEMOCRAT",
+   "name": "Broadrick, Cathy A. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086370",
+   "party": "DEMOCRAT",
+   "name": "Bryant, John W. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069589",
+   "party": "DEMOCRAT",
+   "name": "Bucy III, John H. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084192",
+   "party": "DEMOCRAT",
+   "name": "Campos, Elizabeth (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00065230",
+   "party": "DEMOCRAT",
+   "name": "Canales, Terry (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090301",
+   "party": "DEMOCRAT",
+   "name": "Carr, Frank N. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087920",
+   "party": "DEMOCRAT",
+   "name": "Carranza, Kristian",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090315",
+   "party": "DEMOCRAT",
+   "name": "Carraway, Angela Bree (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087851",
+   "party": "DEMOCRAT",
+   "name": "Castellano, Cecilia (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089650",
+   "party": "DEMOCRAT",
+   "name": "Chavez, Jeff (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086453",
+   "party": "DEMOCRAT",
+   "name": "Childs, Staci D.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "existing-json"
+  },
+  {
+   "filer_id": "00090471",
+   "party": "DEMOCRAT",
+   "name": "Chilmeran, Anissa M.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090332",
+   "party": "DEMOCRAT",
+   "name": "Clayton, Bobbie L. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00081083",
+   "party": "DEMOCRAT",
+   "name": "Cole, Sheryl N. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067957",
+   "party": "DEMOCRAT",
+   "name": "Collier, Nicole D. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067628",
+   "party": "DEMOCRAT",
+   "name": "Cortez, Philip (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00082094",
+   "party": "DEMOCRAT",
+   "name": "Davis, Aicha (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00019811",
+   "party": "DEMOCRAT",
+   "name": "Davis, Yvonne (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088122",
+   "party": "DEMOCRAT",
+   "name": "DeBurr, Detrick V. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089835",
+   "party": "DEMOCRAT",
+   "name": "Dominguez, Jennifer J. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083742",
+   "party": "DEMOCRAT",
+   "name": "Dudding, Janet T. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090338",
+   "party": "DEMOCRAT",
+   "name": "Dunn, Zachary (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090363",
+   "party": "DEMOCRAT",
+   "name": "Durham, Margaret L. (Dr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00021133",
+   "party": "DEMOCRAT",
+   "name": "Dutton Jr., Harold V. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090248",
+   "party": "DEMOCRAT",
+   "name": "Evans, Julie (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085290",
+   "party": "DEMOCRAT",
+   "name": "Evbagharu, Odus E. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090359",
+   "party": "DEMOCRAT",
+   "name": "Ezeonu, Steve",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00020023",
+   "party": "DEMOCRAT",
+   "name": "Flores, Maria Luisa (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088213",
+   "party": "DEMOCRAT",
+   "name": "Fox, Merrie A.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084428",
+   "party": "DEMOCRAT",
+   "name": "Gamez, Erin E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090455",
+   "party": "DEMOCRAT",
+   "name": "Garcia De Leon, Laura",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086297",
+   "party": "DEMOCRAT",
+   "name": "Garcia, Gia Jolene (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088300",
+   "party": "DEMOCRAT",
+   "name": "Garcia, Linda J. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083295",
+   "party": "DEMOCRAT",
+   "name": "Garibay, Montserrat (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090340",
+   "party": "DEMOCRAT",
+   "name": "Garza, Hector (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00082026",
+   "party": "DEMOCRAT",
+   "name": "Gonzalez, Jessica A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00068004",
+   "party": "DEMOCRAT",
+   "name": "Gonzalez, Mary Edna (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089747",
+   "party": "DEMOCRAT",
+   "name": "Guerrero Saenz, Stephanie",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090380",
+   "party": "DEMOCRAT",
+   "name": "Guess, Kristina R.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00062485",
+   "party": "DEMOCRAT",
+   "name": "Gutierrez, Rolando",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "existing-json"
+  },
+  {
+   "filer_id": "00090382",
+   "party": "DEMOCRAT",
+   "name": "Hartmann, Mary K. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00080284",
+   "party": "DEMOCRAT",
+   "name": "Hawkins, Barbara (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090314",
+   "party": "DEMOCRAT",
+   "name": "Henderson, Jasmine A. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089964",
+   "party": "DEMOCRAT",
+   "name": "Herbert, Zachary D. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00057411",
+   "party": "DEMOCRAT",
+   "name": "Hernandez, Ana E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087764",
+   "party": "DEMOCRAT",
+   "name": "Hernandez, Cassandra (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090183",
+   "party": "DEMOCRAT",
+   "name": "Hernandez, Jacqueline (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090287",
+   "party": "DEMOCRAT",
+   "name": "Ho, Andie",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00042130",
+   "party": "DEMOCRAT",
+   "name": "Howard, Donna S. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089976",
+   "party": "DEMOCRAT",
+   "name": "Howard, LaKeisha Demeco (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088385",
+   "party": "DEMOCRAT",
+   "name": "Hunter, Albert",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090095",
+   "party": "DEMOCRAT",
+   "name": "Ibanez, Sandy N. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090322",
+   "party": "DEMOCRAT",
+   "name": "Jackson, Jeffrey T. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090294",
+   "party": "DEMOCRAT",
+   "name": "Jimenez, Christopher R. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067972",
+   "party": "DEMOCRAT",
+   "name": "Johnson, Ann (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086182",
+   "party": "DEMOCRAT",
+   "name": "Jones Jr., Venton C. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086167",
+   "party": "DEMOCRAT",
+   "name": "Jones, Jolanda (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090242",
+   "party": "DEMOCRAT",
+   "name": "Kellum, A'Yonna L. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090444",
+   "party": "DEMOCRAT",
+   "name": "King, Nicole S. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090410",
+   "party": "DEMOCRAT",
+   "name": "Klenz, Mary E. (Dr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090343",
+   "party": "DEMOCRAT",
+   "name": "Knutson, Cullin (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083882",
+   "party": "DEMOCRAT",
+   "name": "Lalani, Suleman (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090030",
+   "party": "DEMOCRAT",
+   "name": "Lathan, Roxanne (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00081679",
+   "party": "DEMOCRAT",
+   "name": "Llewellyn McLaughlin, Beth (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090373",
+   "party": "DEMOCRAT",
+   "name": "Lomick, Ericka L. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00068271",
+   "party": "DEMOCRAT",
+   "name": "Longoria Jr., Oscar L. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090257",
+   "party": "DEMOCRAT",
+   "name": "Lopez, Orlando (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089916",
+   "party": "DEMOCRAT",
+   "name": "Lopez-Resendez, Samantha (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090317",
+   "party": "DEMOCRAT",
+   "name": "Loya, Diana (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089940",
+   "party": "DEMOCRAT",
+   "name": "Luna, Diana M. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00082081",
+   "party": "DEMOCRAT",
+   "name": "Markowitz, Elizabeth A. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090288",
+   "party": "DEMOCRAT",
+   "name": "Marroquin, Gabriel Lozano (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00040542",
+   "party": "DEMOCRAT",
+   "name": "Martinez Fischer, Trey (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00054543",
+   "party": "DEMOCRAT",
+   "name": "Martinez, Armando A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090406",
+   "party": "DEMOCRAT",
+   "name": "Mayes, Joseph L.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089115",
+   "party": "DEMOCRAT",
+   "name": "McGee, Sara A. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090362",
+   "party": "DEMOCRAT",
+   "name": "Meadors, Michael J.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069649",
+   "party": "DEMOCRAT",
+   "name": "Meza, Thresa A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089645",
+   "party": "DEMOCRAT",
+   "name": "Mitchell, Allison",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00062850",
+   "party": "DEMOCRAT",
+   "name": "Moody, Joseph E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084305",
+   "party": "DEMOCRAT",
+   "name": "Morales Jr., Heriberto (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083199",
+   "party": "DEMOCRAT",
+   "name": "Morales, Christina (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00065967",
+   "party": "DEMOCRAT",
+   "name": "Munoz Jr., Sergio (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090321",
+   "party": "DEMOCRAT",
+   "name": "Muse, Fatima L. (Dr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090299",
+   "party": "DEMOCRAT",
+   "name": "Myers, Joseph M. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090203",
+   "party": "DEMOCRAT",
+   "name": "Nickels, Shelly (Dr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088117",
+   "party": "DEMOCRAT",
+   "name": "Norman, Eric D. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090184",
+   "party": "DEMOCRAT",
+   "name": "O'Brien Duzan, Katherine",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089998",
+   "party": "DEMOCRAT",
+   "name": "Ochoa Jr., Oziel (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090304",
+   "party": "DEMOCRAT",
+   "name": "Oldham, Gary C. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084239",
+   "party": "DEMOCRAT",
+   "name": "Ordaz Perez, Claudia (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089951",
+   "party": "DEMOCRAT",
+   "name": "Perez Jr., Humberto R. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00068026",
+   "party": "DEMOCRAT",
+   "name": "Perez, Mary Ann G. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088039",
+   "party": "DEMOCRAT",
+   "name": "Perez, Vincent (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086010",
+   "party": "DEMOCRAT",
+   "name": "Plesa, Mihaela E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00081730",
+   "party": "DEMOCRAT",
+   "name": "Ramos, Ana-Maria (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00021186",
+   "party": "DEMOCRAT",
+   "name": "Raymond, Richard E. Pena (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090193",
+   "party": "DEMOCRAT",
+   "name": "Reeder, Karen E. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089939",
+   "party": "DEMOCRAT",
+   "name": "Reyna, Adrian R.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00062098",
+   "party": "DEMOCRAT",
+   "name": "Reynolds, Ronald E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090024",
+   "party": "DEMOCRAT",
+   "name": "Rivera Perez, Melva (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088267",
+   "party": "DEMOCRAT",
+   "name": "Robinson, Brett A. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069719",
+   "party": "DEMOCRAT",
+   "name": "Romero Jr., Ramon (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067987",
+   "party": "DEMOCRAT",
+   "name": "Rose, Toni N. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090270",
+   "party": "DEMOCRAT",
+   "name": "Salazar, Shiloh K. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090159",
+   "party": "DEMOCRAT",
+   "name": "Salinas, Julio Mauricio (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090303",
+   "party": "DEMOCRAT",
+   "name": "Sanchez, Ceasar (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090058",
+   "party": "DEMOCRAT",
+   "name": "Scott, Moniqua' S. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090207",
+   "party": "DEMOCRAT",
+   "name": "Sedillo, Crystal A. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088197",
+   "party": "DEMOCRAT",
+   "name": "Sethi, Pooja (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083989",
+   "party": "DEMOCRAT",
+   "name": "Shaw, Penny",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "existing-json"
+  },
+  {
+   "filer_id": "00088044",
+   "party": "DEMOCRAT",
+   "name": "Simmons, Lauren Ashley (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089653",
+   "party": "DEMOCRAT",
+   "name": "Smith, Tyler",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089720",
+   "party": "DEMOCRAT",
+   "name": "Srivastava, Sandeep",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090241",
+   "party": "DEMOCRAT",
+   "name": "Stith III, Raymond L.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090132",
+   "party": "DEMOCRAT",
+   "name": "Tatum, Shelley B. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00020791",
+   "party": "DEMOCRAT",
+   "name": "Thompson, Senfronia (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090292",
+   "party": "DEMOCRAT",
+   "name": "Thorne, Catherine M. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089776",
+   "party": "DEMOCRAT",
+   "name": "Turner, Andrew (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088273",
+   "party": "DEMOCRAT",
+   "name": "Turner, Ebony M. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090394",
+   "party": "DEMOCRAT",
+   "name": "Wallace, Heather J. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083578",
+   "party": "DEMOCRAT",
+   "name": "Wallenstein, Joshua C. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088280",
+   "party": "DEMOCRAT",
+   "name": "Ward Johnson, Charlene (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090481",
+   "party": "DEMOCRAT",
+   "name": "Wheatley, Jordan D. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090250",
+   "party": "DEMOCRAT",
+   "name": "White-Williams, Malik J. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087957",
+   "party": "DEMOCRAT",
+   "name": "Williams-Richardson, Dawn T. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090080",
+   "party": "DEMOCRAT",
+   "name": "Wittliff, Herman A. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086104",
+   "party": "DEMOCRAT",
+   "name": "Wooten, Denise (Dr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090253",
+   "party": "DEMOCRAT",
+   "name": "Worku, Yisak T.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00068103",
+   "party": "DEMOCRAT",
+   "name": "Wu, Eugene Y. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00020971",
+   "party": "DEMOCRAT",
+   "name": "Zaffirini, Judith",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "existing-json"
+  },
+  {
+   "filer_id": "00081543",
+   "party": "DEMOCRAT",
+   "name": "Zwiener, Erin A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089818",
+   "party": "GREEN",
+   "name": "Papari, Arshia N. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090091",
+   "party": "LIBERTARIAN",
+   "name": "Cowart, Jessi N. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086246",
+   "party": "LIBERTARIAN",
+   "name": "Hamilton, Darren J.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086360",
+   "party": "LIBERTARIAN",
+   "name": "Miller, Jeffrey A. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090456",
+   "party": "REPUBLICAN",
+   "name": "Abadie, Bonnie",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087887",
+   "party": "REPUBLICAN",
+   "name": "Alders, Benjamin D. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067800",
+   "party": "REPUBLICAN",
+   "name": "Ashby, Trenton E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00070629",
+   "party": "REPUBLICAN",
+   "name": "Bailey, Brad (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087985",
+   "party": "REPUBLICAN",
+   "name": "Barry, Jeffrey M. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088177",
+   "party": "REPUBLICAN",
+   "name": "Bean, Cheryl (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00082346",
+   "party": "REPUBLICAN",
+   "name": "Bell, Gregory (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089991",
+   "party": "REPUBLICAN",
+   "name": "Bennett, David L. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090243",
+   "party": "REPUBLICAN",
+   "name": "Blaylock, Alan J. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067723",
+   "party": "REPUBLICAN",
+   "name": "Bonnen, James Gregory (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087007",
+   "party": "REPUBLICAN",
+   "name": "Borrego, Jorge Antonio (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089714",
+   "party": "REPUBLICAN",
+   "name": "Bowen, Scott A. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00081965",
+   "party": "REPUBLICAN",
+   "name": "Buckley, Bradley L. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086035",
+   "party": "REPUBLICAN",
+   "name": "Bumgarner, Benjamin C (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00070273",
+   "party": "REPUBLICAN",
+   "name": "Burrows, Dustin R. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090404",
+   "party": "REPUBLICAN",
+   "name": "Butler, Alexandria Nicole (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00062309",
+   "party": "REPUBLICAN",
+   "name": "Button, Angie C. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089930",
+   "party": "REPUBLICAN",
+   "name": "Cabrera-Huff, Celeste (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00082646",
+   "party": "REPUBLICAN",
+   "name": "Callas M.D., Gerald R. \"Ray\" (Dr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090273",
+   "party": "REPUBLICAN",
+   "name": "Cisneros, Laura E. (Dr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00051674",
+   "party": "REPUBLICAN",
+   "name": "Cook, David L. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00020051",
+   "party": "REPUBLICAN",
+   "name": "Craddick, Tom (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00051664",
+   "party": "REPUBLICAN",
+   "name": "Cunningham Jr., Charles (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087954",
+   "party": "REPUBLICAN",
+   "name": "Curry, Patrick J. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00051651",
+   "party": "REPUBLICAN",
+   "name": "Darby, Drew (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067768",
+   "party": "REPUBLICAN",
+   "name": "DeAyala, Emilio F. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00080046",
+   "party": "REPUBLICAN",
+   "name": "Dean, Jay (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085950",
+   "party": "REPUBLICAN",
+   "name": "Dorazio, Mark E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087933",
+   "party": "REPUBLICAN",
+   "name": "Dyson, Paul A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088079",
+   "party": "REPUBLICAN",
+   "name": "Fairly, Caroline (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090214",
+   "party": "REPUBLICAN",
+   "name": "Flores, David O. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067748",
+   "party": "REPUBLICAN",
+   "name": "Frank, James B. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00026785",
+   "party": "REPUBLICAN",
+   "name": "Garza, Robert (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00051418",
+   "party": "REPUBLICAN",
+   "name": "Gates Jr., Gary W. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089570",
+   "party": "REPUBLICAN",
+   "name": "Geesaman, Dennis E. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086202",
+   "party": "REPUBLICAN",
+   "name": "Gerdes, Stanley Arthur (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00029493",
+   "party": "REPUBLICAN",
+   "name": "Geren, Charles L. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090204",
+   "party": "REPUBLICAN",
+   "name": "Groves, Gary (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00051797",
+   "party": "REPUBLICAN",
+   "name": "Guillen, Ryan A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067980",
+   "party": "REPUBLICAN",
+   "name": "Hall III, Robert L.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "existing-json"
+  },
+  {
+   "filer_id": "00090454",
+   "party": "REPUBLICAN",
+   "name": "Hall, Heidi D. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089955",
+   "party": "REPUBLICAN",
+   "name": "Hardaway, David Jones (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090461",
+   "party": "REPUBLICAN",
+   "name": "Harding, Dennis Kyle",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085754",
+   "party": "REPUBLICAN",
+   "name": "Harris Davila, Caroline (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00082156",
+   "party": "REPUBLICAN",
+   "name": "Harris, Cody J. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085786",
+   "party": "REPUBLICAN",
+   "name": "Harrison, Brian E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086251",
+   "party": "REPUBLICAN",
+   "name": "Hayes, Christian V. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00031197",
+   "party": "REPUBLICAN",
+   "name": "Hayes, Richard D. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00080101",
+   "party": "REPUBLICAN",
+   "name": "Hefner, Joseph Cole (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088136",
+   "party": "REPUBLICAN",
+   "name": "Hickland, Hillary G. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090342",
+   "party": "REPUBLICAN",
+   "name": "Hoffnagle, Jordan Scott (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085727",
+   "party": "REPUBLICAN",
+   "name": "Holt, Janis A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084941",
+   "party": "REPUBLICAN",
+   "name": "Hopper, Stephen (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00058819",
+   "party": "REPUBLICAN",
+   "name": "Howell, Linda (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084135",
+   "party": "REPUBLICAN",
+   "name": "Hull, Lacey M. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090376",
+   "party": "REPUBLICAN",
+   "name": "Hunt, Julie (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00020493",
+   "party": "REPUBLICAN",
+   "name": "Hunter, Todd A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083642",
+   "party": "REPUBLICAN",
+   "name": "Isaac, Carrie (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090283",
+   "party": "REPUBLICAN",
+   "name": "Jeffreys, Holly L. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088209",
+   "party": "REPUBLICAN",
+   "name": "Johnson-Hernandez, Teresa T. (Dr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088323",
+   "party": "REPUBLICAN",
+   "name": "Kerwin, Helen D. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067681",
+   "party": "REPUBLICAN",
+   "name": "King, Kenneth P. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00041354",
+   "party": "REPUBLICAN",
+   "name": "Kolkhorst, Lois W.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "existing-json"
+  },
+  {
+   "filer_id": "00089869",
+   "party": "REPUBLICAN",
+   "name": "LaBrie, Amanda E. (Ms.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086466",
+   "party": "REPUBLICAN",
+   "name": "Lahood, Marc Andrew (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069756",
+   "party": "REPUBLICAN",
+   "name": "Landgraf, Brooks Frederick (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00067738",
+   "party": "REPUBLICAN",
+   "name": "Leach, Jeff C. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088078",
+   "party": "REPUBLICAN",
+   "name": "Little, Jason Mitchell (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085982",
+   "party": "REPUBLICAN",
+   "name": "Lopez, Janie (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088181",
+   "party": "REPUBLICAN",
+   "name": "Louderback, Andrew J. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085680",
+   "party": "REPUBLICAN",
+   "name": "Lowe, David O. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084939",
+   "party": "REPUBLICAN",
+   "name": "Luther, Shelley A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090458",
+   "party": "REPUBLICAN",
+   "name": "Martinez, Jessica (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090162",
+   "party": "REPUBLICAN",
+   "name": "Martinez, Ricardo (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090065",
+   "party": "REPUBLICAN",
+   "name": "McDonough, Timothy F. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087820",
+   "party": "REPUBLICAN",
+   "name": "McLaughlin Jr., Don E. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088263",
+   "party": "REPUBLICAN",
+   "name": "McQueeney, John W. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090522",
+   "party": "REPUBLICAN",
+   "name": "Medley-Thomas, Melanie J. (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069477",
+   "party": "REPUBLICAN",
+   "name": "Metcalf, William T. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069344",
+   "party": "REPUBLICAN",
+   "name": "Meyer, Morgan D. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00080883",
+   "party": "REPUBLICAN",
+   "name": "Mizani, Armin (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087716",
+   "party": "REPUBLICAN",
+   "name": "Money, Brent A. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090448",
+   "party": "REPUBLICAN",
+   "name": "Moreno, Inocensia",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088346",
+   "party": "REPUBLICAN",
+   "name": "Moreno, Tennyson G.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083809",
+   "party": "REPUBLICAN",
+   "name": "Morgan, Matthew R. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090383",
+   "party": "REPUBLICAN",
+   "name": "Moseley II, Mark A. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087357",
+   "party": "REPUBLICAN",
+   "name": "Mostyn, Benjamin M. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084709",
+   "party": "REPUBLICAN",
+   "name": "Mushtaler M.D., Jennifer (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00081273",
+   "party": "REPUBLICAN",
+   "name": "Noble, Candace T. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085953",
+   "party": "REPUBLICAN",
+   "name": "Olcott, Michael C. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00080010",
+   "party": "REPUBLICAN",
+   "name": "Oliverson, Thomas J. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085955",
+   "party": "REPUBLICAN",
+   "name": "Orr, Angelia Duke (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069343",
+   "party": "REPUBLICAN",
+   "name": "Patterson, Jared L. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069502",
+   "party": "REPUBLICAN",
+   "name": "Paul, Dennis R. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00066066",
+   "party": "REPUBLICAN",
+   "name": "Perry, Charles L.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "existing-json"
+  },
+  {
+   "filer_id": "00088279",
+   "party": "REPUBLICAN",
+   "name": "Pierson, Katrina L. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090102",
+   "party": "REPUBLICAN",
+   "name": "Plaisance, Kristen C.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089479",
+   "party": "REPUBLICAN",
+   "name": "Ramos, Lizbeth",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088090",
+   "party": "REPUBLICAN",
+   "name": "Richardson, Keresa (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090416",
+   "party": "REPUBLICAN",
+   "name": "Romero, Jesus R. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086008",
+   "party": "REPUBLICAN",
+   "name": "Rosa, Oscar (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090524",
+   "party": "REPUBLICAN",
+   "name": "Rosellini, Danny (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00057835",
+   "party": "REPUBLICAN",
+   "name": "Schofield, Michael (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00020891",
+   "party": "REPUBLICAN",
+   "name": "Schoolcraft, Alan L. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090447",
+   "party": "REPUBLICAN",
+   "name": "Schramm, David Joseph",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00069726",
+   "party": "REPUBLICAN",
+   "name": "Shaheen, Matt F. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087849",
+   "party": "REPUBLICAN",
+   "name": "Shofner, Joanne W. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00083793",
+   "party": "REPUBLICAN",
+   "name": "Slawson, Shelby L. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089880",
+   "party": "REPUBLICAN",
+   "name": "Sorrells Fleischmann, Ellen (Mrs.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088341",
+   "party": "REPUBLICAN",
+   "name": "Soto, Sylvia",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085798",
+   "party": "REPUBLICAN",
+   "name": "Sparks, Kevin D",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "existing-json"
+  },
+  {
+   "filer_id": "00082584",
+   "party": "REPUBLICAN",
+   "name": "Spencer, Chris (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085171",
+   "party": "REPUBLICAN",
+   "name": "Spiller, David L. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090042",
+   "party": "REPUBLICAN",
+   "name": "Stanart, Stan (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088343",
+   "party": "REPUBLICAN",
+   "name": "Stanley, Stephen W. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00080325",
+   "party": "REPUBLICAN",
+   "name": "Swanson, Valoree H. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086083",
+   "party": "REPUBLICAN",
+   "name": "Tepper, Carl H. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089817",
+   "party": "REPUBLICAN",
+   "name": "Thigpen, Alan R.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00085663",
+   "party": "REPUBLICAN",
+   "name": "Troxclair, Ellen (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00084254",
+   "party": "REPUBLICAN",
+   "name": "Vasut, Cody T. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00087854",
+   "party": "REPUBLICAN",
+   "name": "Villalobos, Denise (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086012",
+   "party": "REPUBLICAN",
+   "name": "Virdell, Wesley W. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00088008",
+   "party": "REPUBLICAN",
+   "name": "Wharton, Arthur D. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00086218",
+   "party": "REPUBLICAN",
+   "name": "Wilson, Teresa S. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00080350",
+   "party": "REPUBLICAN",
+   "name": "Wilson, Terry M. (The Honorable)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00089637",
+   "party": "REPUBLICAN",
+   "name": "Woodruff, James P. (Mr.)",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  },
+  {
+   "filer_id": "00090237",
+   "party": "REPUBLICAN",
+   "name": "Zhou, Helen Q.",
+   "tagged_at": "2026-04-28T14:29:19Z",
+   "source": "filers.parquet"
+  }
+ ]
+}
